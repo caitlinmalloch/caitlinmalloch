@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.png" alt="Caitlin Malloch, Technical Project Manager: Data Platforms, System Modernization and Agile Delivery" width="100%" /></p>
+<p align="center"><img src="linkedin-banner-hires-3168x792.png" alt="Caitlin Malloch, Technical Project Manager: Data Platforms, System Modernization and Agile Delivery" width="100%" /></p>
 
 <p align="center">🎓 Certified Scrum Master (CSM) | Certified Scrum Product Owner (CSPO)</p>
 <p align="center">📍 Vancouver Island, BC | Pacific Time | Open to remote roles across North America</p>
